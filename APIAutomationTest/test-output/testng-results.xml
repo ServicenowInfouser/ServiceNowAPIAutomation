@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-13T10:59:01 IST" name="APISuite" finished-at="2026-01-13T11:00:31 IST" duration-ms="90085">
+    <groups>
+    </groups>
+    <test started-at="2026-01-13T10:59:01 IST" name="APITests" finished-at="2026-01-13T11:00:31 IST" duration-ms="90085">
+      <class name="api.test.IncidentTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:api.test.IncidentTests@ae13544]" started-at="2026-01-13T10:59:00 IST" name="setup" finished-at="2026-01-13T10:59:01 IST" duration-ms="403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setUpData()[pri:0, instance:api.test.IncidentTests@ae13544]" started-at="2026-01-13T10:59:01 IST" name="setUpData" finished-at="2026-01-13T10:59:01 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpData -->
+        <test-method signature="testPostIncident()[pri:1, instance:api.test.IncidentTests@ae13544]" started-at="2026-01-13T10:59:01 IST" name="testPostIncident" finished-at="2026-01-13T10:59:30 IST" duration-ms="29511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostIncident -->
+        <test-method signature="openIncident()[pri:2, instance:api.test.IncidentTests@ae13544]" started-at="2026-01-13T10:59:30 IST" name="openIncident" finished-at="2026-01-13T11:00:03 IST" duration-ms="32218" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openIncident -->
+        <test-method signature="testGetIncidentByTableName()[pri:3, instance:api.test.IncidentTests@ae13544]" started-at="2026-01-13T11:00:03 IST" name="testGetIncidentByTableName" finished-at="2026-01-13T11:00:07 IST" duration-ms="4697" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetIncidentByTableName -->
+        <test-method signature="testPutIncident()[pri:4, instance:api.test.IncidentTests@ae13544]" started-at="2026-01-13T11:00:07 IST" name="testPutIncident" finished-at="2026-01-13T11:00:25 IST" duration-ms="17687" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPutIncident -->
+        <test-method signature="testDeleteIncidentbySysId()[pri:5, instance:api.test.IncidentTests@ae13544]" started-at="2026-01-13T11:00:25 IST" name="testDeleteIncidentbySysId" finished-at="2026-01-13T11:00:31 IST" duration-ms="5684" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteIncidentbySysId -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:api.test.IncidentTests@ae13544]" started-at="2026-01-13T11:00:31 IST" name="closeBrowser" finished-at="2026-01-13T11:00:32 IST" duration-ms="400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- api.test.IncidentTests -->
+    </test> <!-- APITests -->
+  </suite> <!-- APISuite -->
+</testng-results>
