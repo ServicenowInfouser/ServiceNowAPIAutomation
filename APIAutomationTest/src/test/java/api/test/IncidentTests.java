@@ -34,7 +34,8 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 
 public class IncidentTests extends EncodeBase64 {
-
+	
+	
 	Incident incidentPayload;
 	String recordURL;
 	private String sys_id;
