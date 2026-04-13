@@ -42,7 +42,9 @@ public class IncidentTests extends EncodeBase64 {
 	public static String incidentNumber;
 	public static String apiDesc, apiShortDesc, uiIncidentNumber;
 	
-	//private ExtentTest test;
+	
+	private ExtentTest test;
+	//private ExtentReportManager test;
 
 	@BeforeClass
 	public void setUpData() {
@@ -52,11 +54,13 @@ public class IncidentTests extends EncodeBase64 {
 		incidentPayload.setDescription("Server Issue");
 
 	}
+	   
 
 	@Test(priority = 1)
 	public void testPostIncident() throws InterruptedException {
 
-		//ReportUtils.clearReportsFolder("C:\\Users\\Hemlata Bhujbal\\eclipse-workspace\\APIAutomationTest\\reports");
+		//ReportUtils.clearReportsFolder("C:\\Users\\Hemlata Bhujbal\\git\\APIRepository\\APIAutomationTest\\reports");
+		
 		
 		Response response = IncidentEndPoints.postIncident(incidentPayload);
 
@@ -82,7 +86,7 @@ public class IncidentTests extends EncodeBase64 {
 		System.out.println("Validating description field");
 		Assert.assertEquals(apiDesc, incidentPayload.getDescription(), "description mismatch!");		
 		
-		EncodeBase64.launchBrowser();
+		//EncodeBase64.launchBrowser();
 
 		}
 

@@ -6,14 +6,14 @@
   </listeners>
   <test thread-count="5" name="APITests(failed)">
     <classes>
-      <class name="api.test.IncidentTests">
+      <class name="api.test.ProblemTests">
         <methods>
+          <include name="testPutProblem"/>
           <include name="setUpData"/>
           <include name="closeBrowser"/>
           <include name="setup"/>
-          <include name="testDeleteIncidentbySysId"/>
         </methods>
-      </class> <!-- api.test.IncidentTests -->
+      </class> <!-- api.test.ProblemTests -->
     </classes>
   </test> <!-- APITests(failed) -->
 </suite> <!-- Failed suite [APISuite] -->

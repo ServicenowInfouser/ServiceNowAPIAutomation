@@ -26,7 +26,8 @@ public class ExtentReportManager implements ITestListener {
 	//private static ThreadLocal<ExtentTest> test = new ThreadLocal<>();
 	//private static ExtentSparkReporter reporter;
 	private static ExtentReports extent;
-	//private static ExtentTest test;
+	//private static ExtentTest test2;
+	private static ExtentTest extentTest;
 	public static String reportPath;
 	private static ThreadLocal<ExtentTest> test = new ThreadLocal<>();
 	//public static WebDriver driver;
@@ -34,6 +35,7 @@ public class ExtentReportManager implements ITestListener {
 	
 	public void onStart(ITestContext testContext) 
 	{ 
+		
 		String timestamp = new SimpleDateFormat("yyyy-MM-dd_HH-mm-ss").format(new Date());
 	
 		reportPath = "reports/Test-Report_"+timestamp+".html";
@@ -44,11 +46,17 @@ public class ExtentReportManager implements ITestListener {
 		
 		extent = new ExtentReports();
 		extent.attachReporter(reporter);
+		//parentTest = extent.createTest(testContext.getName());
+		//parentTest.log(Status.INFO, "===== " + testContext.getName() + " Module Started Execution =====");
 		}
+	
+		
 	
 	public void onTestStart(ITestResult result) 
 	{ 
-		ExtentTest extentTest = extent.createTest(result.getMethod().getMethodName()); 
+		//String classname=result.getTestClass().getRealClass().getSimpleName();		
+		extentTest = extent.createTest(result.getMethod().getMethodName());	
+		//extentTest=extent.createTest("===== " + result.getTestClass().getRealClass().getSimpleName() + " started execution =====");
 		test.set(extentTest);
 	}
 		 
@@ -91,11 +99,21 @@ public class ExtentReportManager implements ITestListener {
 	}
 	
     public void onFinish(ITestContext context) 
+    
     { 
+    	//ExtentTest endLog = extent.createTest("-----End of Class Execution-----"); 
+    	//endLog.info("All tests from class " + context.getName() + " have finished.");
     	extent.flush(); 
     }
     
     public static void logStep(String message) { test.get().pass(message); }
+
+
+
+//	public static ExtentReports getExtent() {
+//		// TODO Auto-generated method stub
+//		return null;
+//	}
 	
 	
 //	private static ExtentSparkReporter reporter;

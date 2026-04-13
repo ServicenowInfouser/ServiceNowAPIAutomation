@@ -6,7 +6,10 @@
 </listeners>
   <test thread-count="5" name="APITests">
     <classes>
+    <!-- <class name="api.utilities.EncodeBase64"/> -->  <!-- ensures @BeforeSuite runs -->
       <class name="api.test.IncidentTests"/>
+      <!-- <class name="api.test.ProblemTests"/>
+      <class name="api.test.ChangeTests"/>  -->
       
     </classes>
   </test> <!-- APITests -->

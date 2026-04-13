@@ -8,6 +8,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.ITestResult;
+import org.testng.annotations.AfterClass;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeClass;
@@ -26,7 +27,7 @@ import io.restassured.specification.RequestSpecification;
 
 public class EncodeBase64 {
 	
-	public static WebDriver driver;
+	protected static WebDriver driver;
     protected static ExtentReports extent;
     protected ExtentTest test;
     
@@ -44,11 +45,13 @@ public class EncodeBase64 {
         requestSpec = new RequestSpecBuilder()
                 .setBaseUri(baseUrl)
                 .setAuth(RestAssured.basic(username, password))
-                .build();    
+                .build();  
         
-            }     
-    
-    public static void launchBrowser() {
+        launchBrowser();
+        
+        
+            } 
+       public static void launchBrowser() {
     	
     	String browser = System.getProperty("browser", "chrome");
 
@@ -66,6 +69,8 @@ public class EncodeBase64 {
         driver.findElement(By.id("sysverb_login")).click();
     }
     
+    
+    
     @AfterSuite
     public static void closeBrowser() {
     	if (driver != null) 
@@ -77,6 +82,18 @@ public class EncodeBase64 {
     public WebDriver getDriver() 
     { return driver; 
     }
+    
+    
+//    @AfterClass
+//    public void afterClass() {
+//        ExtentTest endMarker = ExtentReportManager.getExtent().createTest(
+//            "----End of all Incident tests----"
+//        );
+//        endMarker.pass("IncidentTests execution completed.");
+//    }
+
+
+
 
     
 //    @AfterSuite
